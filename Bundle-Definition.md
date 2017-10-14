@@ -1,3 +1,7 @@
+# Workflow
+
+1. POST _Artifact Specification_ to `/deployment/start` which returns the _Deployment Specification Plan_ with a `plan id`
+1. POST the _Deployment Specification Plan_ to `/deployment/<plan id>/finish` indicating if it was successful or not.
 
 # Middletier
 ## OFM 11g
