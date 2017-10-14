@@ -49,7 +49,7 @@
     }, {
       "name": "ca.bc.gov.nrs.titan.nrs-titan-ds",
       "resolution": "mandatory",
-      "version": "[1.0,2.0)"
+      "version": "1.0"
     }
   ]
 }
