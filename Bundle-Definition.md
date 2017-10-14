@@ -65,6 +65,7 @@
   "Vendor-Contact": "E-mail addresses for contacting developers or support mailbox",
   "Version": "<auto>",
   "Host": [
+     {"name":"os.linux.redhat", "version":"6"},
      {"name":"org.apache.tomcat.standalone", "version":"[7,8)"},
      {"name":"com.oracle.jvm.standalone", "version":"[1.7,1.8)"},
   ],
