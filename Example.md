@@ -13,3 +13,6 @@ Rules:
 * Components are manifestation of Artifacts
 * ComponentEnvironment is the manifested instance of a component in a specific Environment
 * Environment is a grouping of ComponentEnvironment
+
+
+How to handle Environment and Version parameters?
