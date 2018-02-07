@@ -6,6 +6,8 @@ Components:
 - Environment:
 - ComponentEnvironment:
 - System:
+- DeploymentSpec:
+- ArtifactDeploymentSpec:
 
 Rules:
 * ArtifactVersion is a manifestation of an Artifact
